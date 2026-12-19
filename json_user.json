@@ -1,0 +1,14 @@
+{
+    "name": "Увася",
+    "age": 40,
+    "married?": false,
+    "courses": [
+        "Python",
+        "QA Automation",
+        "Ебланство"
+    ],
+    "address": {
+        "city": "Москва",
+        "zip": "128071"
+    }
+}
